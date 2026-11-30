@@ -4,7 +4,6 @@ Estudante de Sistemas de Informação e Analista de suporte técnico com experi�
 
 ## Stack
 
-<div align="center">
 | Categoria | Tecnologias |
 |---|---|
 | Sistemas | Linux, Bash, Windows Server |
@@ -17,8 +16,6 @@ Estudante de Sistemas de Informação e Analista de suporte técnico com experi�
 | Virtualização | VMware, Hyper-V, VirtualBox |
 | CI/CD | GitHub Actions, Jenkins, GitLab CI |
 | Servidores web | Apache, nginx |
- 
-</div>
 
 ## Projetos
 
